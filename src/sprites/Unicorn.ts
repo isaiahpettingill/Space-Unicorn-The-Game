@@ -12,7 +12,7 @@ export default class Unicorn {
     }
 
     preload() {
-        this.#scene.load.spritesheet('unicorn', '/unicorn.spritesheet.png', { frameWidth: Metadata.size.x, frameHeight: Metadata.size.y })
+        this.#scene.load.spritesheet('unicorn', './unicorn.spritesheet.png', { frameWidth: Metadata.size.x, frameHeight: Metadata.size.y })
 
     }
 
